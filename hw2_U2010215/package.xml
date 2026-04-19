@@ -1,0 +1,15 @@
+<?xml version="1.0"?>
+<package format="2">
+  <name>hw2_U2210215</name>
+  <version>1.0.0</version>
+  <description>TurtleBot3 Digit Formation - digits 215</description>
+  <maintainer email="dilyor@inha.uz">Dilyor</maintainer>
+  <license>MIT</license>
+  <buildtool_depend>catkin</buildtool_depend>
+  <depend>rospy</depend>
+  <depend>std_msgs</depend>
+  <depend>geometry_msgs</depend>
+  <depend>nav_msgs</depend>
+  <depend>gazebo_ros</depend>
+  <depend>turtlebot3_description</depend>
+</package>

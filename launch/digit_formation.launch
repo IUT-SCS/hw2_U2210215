@@ -1,0 +1,224 @@
+<launch>
+
+  <!-- Optimised empty world: physics at 250 Hz, no shadows -->
+  <include file="$(find gazebo_ros)/launch/empty_world.launch">
+    <arg name="paused"          value="false"/>
+    <arg name="use_sim_time"    value="true"/>
+    <arg name="gui"             value="true"/>
+    <arg name="headless"        value="false"/>
+    <arg name="debug"           value="false"/>
+    <arg name="verbose"         value="false"/>
+    <arg name="world_name"      value="$(find hw2_U2210215)/worlds/fast.world"/>
+  </include>
+
+  <!-- Robot 0 -->
+  <group ns="tb3_0">
+    <param name="robot_description" command="$(find xacro)/xacro $(find hw2_U2210215)/urdf/turtlebot3_burger_no_lidar.urdf.xacro"/>
+    <node pkg="gazebo_ros" type="spawn_model" name="spawn_tb3_0"
+          args="-urdf -model tb3_0 -x -7.25 -y -4.0 -z 0.0 -param robot_description"/>
+  </group>
+
+  <!-- Robot 1 -->
+  <group ns="tb3_1">
+    <param name="robot_description" command="$(find xacro)/xacro $(find hw2_U2210215)/urdf/turtlebot3_burger_no_lidar.urdf.xacro"/>
+    <node pkg="gazebo_ros" type="spawn_model" name="spawn_tb3_1"
+          args="-urdf -model tb3_1 -x -6.75 -y -4.0 -z 0.0 -param robot_description"/>
+  </group>
+
+  <!-- Robot 2 -->
+  <group ns="tb3_2">
+    <param name="robot_description" command="$(find xacro)/xacro $(find hw2_U2210215)/urdf/turtlebot3_burger_no_lidar.urdf.xacro"/>
+    <node pkg="gazebo_ros" type="spawn_model" name="spawn_tb3_2"
+          args="-urdf -model tb3_2 -x -6.25 -y -4.0 -z 0.0 -param robot_description"/>
+  </group>
+
+  <!-- Robot 3 -->
+  <group ns="tb3_3">
+    <param name="robot_description" command="$(find xacro)/xacro $(find hw2_U2210215)/urdf/turtlebot3_burger_no_lidar.urdf.xacro"/>
+    <node pkg="gazebo_ros" type="spawn_model" name="spawn_tb3_3"
+          args="-urdf -model tb3_3 -x -5.75 -y -4.0 -z 0.0 -param robot_description"/>
+  </group>
+
+  <!-- Robot 4 -->
+  <group ns="tb3_4">
+    <param name="robot_description" command="$(find xacro)/xacro $(find hw2_U2210215)/urdf/turtlebot3_burger_no_lidar.urdf.xacro"/>
+    <node pkg="gazebo_ros" type="spawn_model" name="spawn_tb3_4"
+          args="-urdf -model tb3_4 -x -5.25 -y -4.0 -z 0.0 -param robot_description"/>
+  </group>
+
+  <!-- Robot 5 -->
+  <group ns="tb3_5">
+    <param name="robot_description" command="$(find xacro)/xacro $(find hw2_U2210215)/urdf/turtlebot3_burger_no_lidar.urdf.xacro"/>
+    <node pkg="gazebo_ros" type="spawn_model" name="spawn_tb3_5"
+          args="-urdf -model tb3_5 -x -4.75 -y -4.0 -z 0.0 -param robot_description"/>
+  </group>
+
+  <!-- Robot 6 -->
+  <group ns="tb3_6">
+    <param name="robot_description" command="$(find xacro)/xacro $(find hw2_U2210215)/urdf/turtlebot3_burger_no_lidar.urdf.xacro"/>
+    <node pkg="gazebo_ros" type="spawn_model" name="spawn_tb3_6"
+          args="-urdf -model tb3_6 -x -4.25 -y -4.0 -z 0.0 -param robot_description"/>
+  </group>
+
+  <!-- Robot 7 -->
+  <group ns="tb3_7">
+    <param name="robot_description" command="$(find xacro)/xacro $(find hw2_U2210215)/urdf/turtlebot3_burger_no_lidar.urdf.xacro"/>
+    <node pkg="gazebo_ros" type="spawn_model" name="spawn_tb3_7"
+          args="-urdf -model tb3_7 -x -3.75 -y -4.0 -z 0.0 -param robot_description"/>
+  </group>
+
+  <!-- Robot 8 -->
+  <group ns="tb3_8">
+    <param name="robot_description" command="$(find xacro)/xacro $(find hw2_U2210215)/urdf/turtlebot3_burger_no_lidar.urdf.xacro"/>
+    <node pkg="gazebo_ros" type="spawn_model" name="spawn_tb3_8"
+          args="-urdf -model tb3_8 -x -3.25 -y -4.0 -z 0.0 -param robot_description"/>
+  </group>
+
+  <!-- Robot 9 -->
+  <group ns="tb3_9">
+    <param name="robot_description" command="$(find xacro)/xacro $(find hw2_U2210215)/urdf/turtlebot3_burger_no_lidar.urdf.xacro"/>
+    <node pkg="gazebo_ros" type="spawn_model" name="spawn_tb3_9"
+          args="-urdf -model tb3_9 -x -2.75 -y -4.0 -z 0.0 -param robot_description"/>
+  </group>
+
+  <!-- Robot 10 -->
+  <group ns="tb3_10">
+    <param name="robot_description" command="$(find xacro)/xacro $(find hw2_U2210215)/urdf/turtlebot3_burger_no_lidar.urdf.xacro"/>
+    <node pkg="gazebo_ros" type="spawn_model" name="spawn_tb3_10"
+          args="-urdf -model tb3_10 -x -2.25 -y -4.0 -z 0.0 -param robot_description"/>
+  </group>
+
+  <!-- Robot 11 -->
+  <group ns="tb3_11">
+    <param name="robot_description" command="$(find xacro)/xacro $(find hw2_U2210215)/urdf/turtlebot3_burger_no_lidar.urdf.xacro"/>
+    <node pkg="gazebo_ros" type="spawn_model" name="spawn_tb3_11"
+          args="-urdf -model tb3_11 -x -1.75 -y -4.0 -z 0.0 -param robot_description"/>
+  </group>
+
+  <!-- Robot 12 -->
+  <group ns="tb3_12">
+    <param name="robot_description" command="$(find xacro)/xacro $(find hw2_U2210215)/urdf/turtlebot3_burger_no_lidar.urdf.xacro"/>
+    <node pkg="gazebo_ros" type="spawn_model" name="spawn_tb3_12"
+          args="-urdf -model tb3_12 -x -1.25 -y -4.0 -z 0.0 -param robot_description"/>
+  </group>
+
+  <!-- Robot 13 -->
+  <group ns="tb3_13">
+    <param name="robot_description" command="$(find xacro)/xacro $(find hw2_U2210215)/urdf/turtlebot3_burger_no_lidar.urdf.xacro"/>
+    <node pkg="gazebo_ros" type="spawn_model" name="spawn_tb3_13"
+          args="-urdf -model tb3_13 -x -0.75 -y -4.0 -z 0.0 -param robot_description"/>
+  </group>
+
+  <!-- Robot 14 -->
+  <group ns="tb3_14">
+    <param name="robot_description" command="$(find xacro)/xacro $(find hw2_U2210215)/urdf/turtlebot3_burger_no_lidar.urdf.xacro"/>
+    <node pkg="gazebo_ros" type="spawn_model" name="spawn_tb3_14"
+          args="-urdf -model tb3_14 -x -0.25 -y -4.0 -z 0.0 -param robot_description"/>
+  </group>
+
+  <!-- Robot 15 -->
+  <group ns="tb3_15">
+    <param name="robot_description" command="$(find xacro)/xacro $(find hw2_U2210215)/urdf/turtlebot3_burger_no_lidar.urdf.xacro"/>
+    <node pkg="gazebo_ros" type="spawn_model" name="spawn_tb3_15"
+          args="-urdf -model tb3_15 -x 0.25 -y -4.0 -z 0.0 -param robot_description"/>
+  </group>
+
+  <!-- Robot 16 -->
+  <group ns="tb3_16">
+    <param name="robot_description" command="$(find xacro)/xacro $(find hw2_U2210215)/urdf/turtlebot3_burger_no_lidar.urdf.xacro"/>
+    <node pkg="gazebo_ros" type="spawn_model" name="spawn_tb3_16"
+          args="-urdf -model tb3_16 -x 0.75 -y -4.0 -z 0.0 -param robot_description"/>
+  </group>
+
+  <!-- Robot 17 -->
+  <group ns="tb3_17">
+    <param name="robot_description" command="$(find xacro)/xacro $(find hw2_U2210215)/urdf/turtlebot3_burger_no_lidar.urdf.xacro"/>
+    <node pkg="gazebo_ros" type="spawn_model" name="spawn_tb3_17"
+          args="-urdf -model tb3_17 -x 1.25 -y -4.0 -z 0.0 -param robot_description"/>
+  </group>
+
+  <!-- Robot 18 -->
+  <group ns="tb3_18">
+    <param name="robot_description" command="$(find xacro)/xacro $(find hw2_U2210215)/urdf/turtlebot3_burger_no_lidar.urdf.xacro"/>
+    <node pkg="gazebo_ros" type="spawn_model" name="spawn_tb3_18"
+          args="-urdf -model tb3_18 -x 1.75 -y -4.0 -z 0.0 -param robot_description"/>
+  </group>
+
+  <!-- Robot 19 -->
+  <group ns="tb3_19">
+    <param name="robot_description" command="$(find xacro)/xacro $(find hw2_U2210215)/urdf/turtlebot3_burger_no_lidar.urdf.xacro"/>
+    <node pkg="gazebo_ros" type="spawn_model" name="spawn_tb3_19"
+          args="-urdf -model tb3_19 -x 2.25 -y -4.0 -z 0.0 -param robot_description"/>
+  </group>
+
+  <!-- Robot 20 -->
+  <group ns="tb3_20">
+    <param name="robot_description" command="$(find xacro)/xacro $(find hw2_U2210215)/urdf/turtlebot3_burger_no_lidar.urdf.xacro"/>
+    <node pkg="gazebo_ros" type="spawn_model" name="spawn_tb3_20"
+          args="-urdf -model tb3_20 -x 2.75 -y -4.0 -z 0.0 -param robot_description"/>
+  </group>
+
+  <!-- Robot 21 -->
+  <group ns="tb3_21">
+    <param name="robot_description" command="$(find xacro)/xacro $(find hw2_U2210215)/urdf/turtlebot3_burger_no_lidar.urdf.xacro"/>
+    <node pkg="gazebo_ros" type="spawn_model" name="spawn_tb3_21"
+          args="-urdf -model tb3_21 -x 3.25 -y -4.0 -z 0.0 -param robot_description"/>
+  </group>
+
+  <!-- Robot 22 -->
+  <group ns="tb3_22">
+    <param name="robot_description" command="$(find xacro)/xacro $(find hw2_U2210215)/urdf/turtlebot3_burger_no_lidar.urdf.xacro"/>
+    <node pkg="gazebo_ros" type="spawn_model" name="spawn_tb3_22"
+          args="-urdf -model tb3_22 -x 3.75 -y -4.0 -z 0.0 -param robot_description"/>
+  </group>
+
+  <!-- Robot 23 -->
+  <group ns="tb3_23">
+    <param name="robot_description" command="$(find xacro)/xacro $(find hw2_U2210215)/urdf/turtlebot3_burger_no_lidar.urdf.xacro"/>
+    <node pkg="gazebo_ros" type="spawn_model" name="spawn_tb3_23"
+          args="-urdf -model tb3_23 -x 4.25 -y -4.0 -z 0.0 -param robot_description"/>
+  </group>
+
+  <!-- Robot 24 -->
+  <group ns="tb3_24">
+    <param name="robot_description" command="$(find xacro)/xacro $(find hw2_U2210215)/urdf/turtlebot3_burger_no_lidar.urdf.xacro"/>
+    <node pkg="gazebo_ros" type="spawn_model" name="spawn_tb3_24"
+          args="-urdf -model tb3_24 -x 4.75 -y -4.0 -z 0.0 -param robot_description"/>
+  </group>
+
+  <!-- Robot 25 -->
+  <group ns="tb3_25">
+    <param name="robot_description" command="$(find xacro)/xacro $(find hw2_U2210215)/urdf/turtlebot3_burger_no_lidar.urdf.xacro"/>
+    <node pkg="gazebo_ros" type="spawn_model" name="spawn_tb3_25"
+          args="-urdf -model tb3_25 -x 5.25 -y -4.0 -z 0.0 -param robot_description"/>
+  </group>
+
+  <!-- Robot 26 -->
+  <group ns="tb3_26">
+    <param name="robot_description" command="$(find xacro)/xacro $(find hw2_U2210215)/urdf/turtlebot3_burger_no_lidar.urdf.xacro"/>
+    <node pkg="gazebo_ros" type="spawn_model" name="spawn_tb3_26"
+          args="-urdf -model tb3_26 -x 5.75 -y -4.0 -z 0.0 -param robot_description"/>
+  </group>
+
+  <!-- Robot 27 -->
+  <group ns="tb3_27">
+    <param name="robot_description" command="$(find xacro)/xacro $(find hw2_U2210215)/urdf/turtlebot3_burger_no_lidar.urdf.xacro"/>
+    <node pkg="gazebo_ros" type="spawn_model" name="spawn_tb3_27"
+          args="-urdf -model tb3_27 -x 6.25 -y -4.0 -z 0.0 -param robot_description"/>
+  </group>
+
+  <!-- Robot 28 -->
+  <group ns="tb3_28">
+    <param name="robot_description" command="$(find xacro)/xacro $(find hw2_U2210215)/urdf/turtlebot3_burger_no_lidar.urdf.xacro"/>
+    <node pkg="gazebo_ros" type="spawn_model" name="spawn_tb3_28"
+          args="-urdf -model tb3_28 -x 6.75 -y -4.0 -z 0.0 -param robot_description"/>
+  </group>
+
+  <!-- Robot 29 -->
+  <group ns="tb3_29">
+    <param name="robot_description" command="$(find xacro)/xacro $(find hw2_U2210215)/urdf/turtlebot3_burger_no_lidar.urdf.xacro"/>
+    <node pkg="gazebo_ros" type="spawn_model" name="spawn_tb3_29"
+          args="-urdf -model tb3_29 -x 7.25 -y -4.0 -z 0.0 -param robot_description"/>
+  </group>
+
+</launch>
